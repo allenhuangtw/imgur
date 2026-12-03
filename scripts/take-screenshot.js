@@ -9,7 +9,7 @@ const path = require('path');
   });
   const page = await context.newPage();
 
-  const baseUrl = process.env.WORKER_DOMAIN || 'https://www.twitchevent.workers.dev';
+  const baseUrl = process.env.WORKER_DOMAIN || 'https://www.tofutalkbot.workers.dev';
   
   // 🌟 1. 必須先在這裡宣告並取得環境變數
   const obsKey = (process.env.OBS_KEY || '').trim();
