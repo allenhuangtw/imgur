@@ -32,7 +32,7 @@ jobs:
 
       - name: Run screenshot script
         env:
-          WORKER_DOMAIN: "https://www.twitchevent.workers.dev"
+          WORKER_DOMAIN: "https://www.tofutalkbot.workers.dev"
           OBS_KEY: ${{ secrets.OBS_KEY }}
         run: node scripts/take-screenshot.js
 
